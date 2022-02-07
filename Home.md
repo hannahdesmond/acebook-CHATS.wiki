@@ -1,4 +1,4 @@
-Welcome to the acebook-CHATS wiki!
+# Welcome to the Acebook-CHATS wiki!
 
 This Wiki is to document the project's progress and reflections. Check out the pages for each sprint.
 
