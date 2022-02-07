@@ -1,5 +1,5 @@
 # Sprint 1
-### 10-11 Feb
+10-11 Feb
 
 ## Morning stand-up notes
 
