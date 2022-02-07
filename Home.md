@@ -1,6 +1,9 @@
 Welcome to the acebook-CHATS wiki!
 
-[Trello] (https://trello.com/b/VqKJnnuN/acebook-chats)
+This Wiki is to document the project's progress and reflections. Check out the pages for each sprint.
 
-[Retro Guidance] (https://github.com/makersacademy/course/blob/main/pills/project_retrospective.md)
+### Links
+[Team Trello](https://trello.com/b/VqKJnnuN/acebook-chats)
+[Guidance for Retros](https://github.com/makersacademy/course/blob/main/pills/project_retrospective.md)
+
 
