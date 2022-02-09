@@ -7,6 +7,7 @@ We set up the Trello board and read about how to run sprints, stand-ups and retr
 ### 8th Feb
 
 ### 9th Feb
+We decided to split off so that one group could perform some research on rails and get a high-level overview of the framework. The other pair continued to work on sign up, sign in & sign out functionalities using the devise functionalities. 
 
 ## Afternoon stand-up notes
 ### 7th Feb
@@ -16,6 +17,7 @@ We split off into two – one group to research Heroku and the other to look at 
 ### 8th Feb
 
 ### 9th Feb
+The pair who worked on the devise project shared the progress of their work and walked the other group through the code. This allowed the other pair group to get up to speed with rails and understand the code progress with devise. 
 
 ## End-of-day retro
 ### 7th Feb
